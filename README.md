@@ -34,7 +34,7 @@ git clone https://github.com/m-kleskovich/C-Type-Xray.git && cd C-Type-Xray
 ~~~
 2. Compile the source code
 ~~~bash
-gcc -std=c11 main.c -o c-type-xray
+gcc -std=c99 main.c -o c-type-xray
 ~~~
 3. Run the executable
 ~~~bash
